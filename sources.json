@@ -213,10 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2132059899786121508",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2132067467350675906",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2131692325831311775",
-      "https://twitter.com/SkyNewsArabia_B/status/2131692552063713627",
       "https://twitter.com/SkyNewsArabia_B/status/2131692830104154518",
       "https://twitter.com/SkyNewsArabia_B/status/2131287066852077658",
       "https://twitter.com/SkyNewsArabia_B/status/2131696970242904428",
@@ -314,7 +312,9 @@
       "https://twitter.com/SkyNewsArabia_B/status/2132050993143841024",
       "https://twitter.com/SkyNewsArabia_B/status/2132051043576054032",
       "https://twitter.com/SkyNewsArabia_B/status/2132051069329146307",
-      "https://twitter.com/SkyNewsArabia_B/status/2132059899786121508"
+      "https://twitter.com/SkyNewsArabia_B/status/2132059899786121508",
+      "https://twitter.com/SkyNewsArabia_B/status/2132066837609546214",
+      "https://twitter.com/SkyNewsArabia_B/status/2132067467350675906"
     ]
   },
   "Shin": {
@@ -795,9 +795,8 @@
   },
   "MiddleEast24": {
     "username": "MiddleEast_24",
-    "last_guid": "https://twitter.com/MiddleEast_24/status/2132053162936967237",
+    "last_guid": "https://twitter.com/MiddleEast_24/status/2132068262712345084",
     "seen": [
-      "https://twitter.com/MiddleEast_24/status/2130563093961080914",
       "https://twitter.com/MiddleEast_24/status/2130604142301470774",
       "https://twitter.com/MiddleEast_24/status/2130618711711350879",
       "https://twitter.com/MiddleEast_24/status/2130633811134472415",
@@ -896,7 +895,8 @@
       "https://twitter.com/MiddleEast_24/status/2132007864461934873",
       "https://twitter.com/MiddleEast_24/status/2132022964128457053",
       "https://twitter.com/MiddleEast_24/status/2132037805496824319",
-      "https://twitter.com/MiddleEast_24/status/2132053162936967237"
+      "https://twitter.com/MiddleEast_24/status/2132053162936967237",
+      "https://twitter.com/MiddleEast_24/status/2132068262712345084"
     ]
   },
   "NBC": {
