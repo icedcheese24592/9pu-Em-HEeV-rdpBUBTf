@@ -1,10 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2132465104788545804",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2132467996375277924",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2132204013949243478",
-      "https://twitter.com/IranIntlbrk/status/2132205346479387073",
       "https://twitter.com/IranIntlbrk/status/2132206171641516221",
       "https://twitter.com/IranIntlbrk/status/2132207611940679811",
       "https://twitter.com/IranIntlbrk/status/2132211597414150216",
@@ -102,7 +100,9 @@
       "https://twitter.com/IranIntlbrk/status/2132454002927542511",
       "https://twitter.com/IranIntlbrk/status/2132460519756079193",
       "https://twitter.com/IranIntlbrk/status/2132464494513160522",
-      "https://twitter.com/IranIntlbrk/status/2132465104788545804"
+      "https://twitter.com/IranIntlbrk/status/2132465104788545804",
+      "https://twitter.com/IranIntlbrk/status/2132467777223225457",
+      "https://twitter.com/IranIntlbrk/status/2132467996375277924"
     ]
   },
   "CNN": {
@@ -585,10 +585,8 @@
   },
   "Open Source Intel": {
     "username": "Osint613",
-    "last_guid": "https://twitter.com/Osint613/status/2132463759608172611",
+    "last_guid": "https://twitter.com/Osint613/status/2132467504610209803",
     "seen": [
-      "https://twitter.com/Osint613/status/2132123367369023583",
-      "https://twitter.com/Osint613/status/2132123574244618740",
       "https://twitter.com/Osint613/status/2132124304275804529",
       "https://twitter.com/Osint613/status/2132126382876496115",
       "https://twitter.com/Osint613/status/2132129756178993292",
@@ -686,14 +684,15 @@
       "https://twitter.com/Osint613/status/2132454728416317564",
       "https://twitter.com/Osint613/status/2132456460605161642",
       "https://twitter.com/Osint613/status/2132462841869332806",
-      "https://twitter.com/Osint613/status/2132463759608172611"
+      "https://twitter.com/Osint613/status/2132463759608172611",
+      "https://twitter.com/Osint613/status/2132467213240246537",
+      "https://twitter.com/Osint613/status/2132467504610209803"
     ]
   },
   "Channel 14": {
     "username": "c14english",
-    "last_guid": "https://twitter.com/c14english/status/2132464726924017811",
+    "last_guid": "https://twitter.com/c14english/status/2132467291321487757",
     "seen": [
-      "https://twitter.com/c14english/status/2131058924031721768",
       "https://twitter.com/c14english/status/2131059122556604780",
       "https://twitter.com/c14english/status/2131059480645210414",
       "https://twitter.com/c14english/status/2131061983285768589",
@@ -792,7 +791,8 @@
       "https://twitter.com/c14english/status/2132455738039550097",
       "https://twitter.com/c14english/status/2132461595049558152",
       "https://twitter.com/c14english/status/2132463814062780847",
-      "https://twitter.com/c14english/status/2132464726924017811"
+      "https://twitter.com/c14english/status/2132464726924017811",
+      "https://twitter.com/c14english/status/2132467291321487757"
     ]
   },
   "MiddleEast24": {
@@ -1241,9 +1241,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2132463579567710538",
+    "last_guid": "https://twitter.com/clashreport/status/2132468532361478241",
     "seen": [
-      "https://twitter.com/clashreport/status/2132353693794124141",
       "https://twitter.com/clashreport/status/2132353874614751525",
       "https://twitter.com/clashreport/status/2132354128252752149",
       "https://twitter.com/clashreport/status/2132354607414469069",
@@ -1342,7 +1341,8 @@
       "https://twitter.com/clashreport/status/2132454973845712976",
       "https://twitter.com/clashreport/status/2132462097816818010",
       "https://twitter.com/clashreport/status/2132462710071980057",
-      "https://twitter.com/clashreport/status/2132463579567710538"
+      "https://twitter.com/clashreport/status/2132463579567710538",
+      "https://twitter.com/clashreport/status/2132468532361478241"
     ]
   }
 }
