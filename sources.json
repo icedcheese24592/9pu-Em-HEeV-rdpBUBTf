@@ -319,10 +319,8 @@
   },
   "Shin": {
     "username": "hey_itsmyturn",
-    "last_guid": "https://twitter.com/hey_itsmyturn/status/2133136815720681691",
+    "last_guid": "https://twitter.com/hey_itsmyturn/status/2133139415476146490",
     "seen": [
-      "https://twitter.com/hey_itsmyturn/status/2132726368441868412",
-      "https://twitter.com/hey_itsmyturn/status/2132729727697756467",
       "https://twitter.com/hey_itsmyturn/status/2132744315541524576",
       "https://twitter.com/hey_itsmyturn/status/2132744848184689068",
       "https://twitter.com/hey_itsmyturn/status/2132745062039560618",
@@ -420,7 +418,9 @@
       "https://twitter.com/hey_itsmyturn/status/2133120108864110808",
       "https://twitter.com/hey_itsmyturn/status/2133120385449095650",
       "https://twitter.com/hey_itsmyturn/status/2133128326063509924",
-      "https://twitter.com/hey_itsmyturn/status/2133136815720681691"
+      "https://twitter.com/hey_itsmyturn/status/2133136815720681691",
+      "https://twitter.com/hey_itsmyturn/status/2133139352477643252",
+      "https://twitter.com/hey_itsmyturn/status/2133139415476146490"
     ]
   },
   "NetBlocks": {
@@ -802,9 +802,8 @@
   },
   "MiddleEast24": {
     "username": "MiddleEast_24",
-    "last_guid": "https://twitter.com/MiddleEast_24/status/2133110128949780856",
+    "last_guid": "https://twitter.com/MiddleEast_24/status/2133140326940291504",
     "seen": [
-      "https://twitter.com/MiddleEast_24/status/2131550363996361041",
       "https://twitter.com/MiddleEast_24/status/2131569979141271882",
       "https://twitter.com/MiddleEast_24/status/2131600178171818475",
       "https://twitter.com/MiddleEast_24/status/2131615277704253947",
@@ -903,7 +902,8 @@
       "https://twitter.com/MiddleEast_24/status/2133064829279862916",
       "https://twitter.com/MiddleEast_24/status/2133079928644182131",
       "https://twitter.com/MiddleEast_24/status/2133095028096413850",
-      "https://twitter.com/MiddleEast_24/status/2133110128949780856"
+      "https://twitter.com/MiddleEast_24/status/2133110128949780856",
+      "https://twitter.com/MiddleEast_24/status/2133140326940291504"
     ]
   },
   "NBC": {
@@ -1251,14 +1251,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2133137565943312541",
+    "last_guid": "https://twitter.com/clashreport/status/2133139991756784030",
     "seen": [
-      "https://twitter.com/clashreport/status/2132954597299802244",
-      "https://twitter.com/clashreport/status/2132954295679033747",
-      "https://twitter.com/clashreport/status/2132957811193921657",
-      "https://twitter.com/clashreport/status/2132957959798047202",
-      "https://twitter.com/clashreport/status/2132958007818657910",
-      "https://twitter.com/clashreport/status/2132958192690757794",
       "https://twitter.com/clashreport/status/2132958414590595536",
       "https://twitter.com/clashreport/status/2132958428372877463",
       "https://twitter.com/clashreport/status/2132958620635578848",
@@ -1352,7 +1346,13 @@
       "https://twitter.com/clashreport/status/2133132946210996417",
       "https://twitter.com/clashreport/status/2133136574787289384",
       "https://twitter.com/clashreport/status/2133137293003391076",
-      "https://twitter.com/clashreport/status/2133137565943312541"
+      "https://twitter.com/clashreport/status/2133137565943312541",
+      "https://twitter.com/clashreport/status/2133137962254942346",
+      "https://twitter.com/clashreport/status/2133138439738622169",
+      "https://twitter.com/clashreport/status/2133138749567430888",
+      "https://twitter.com/clashreport/status/2133139030829146463",
+      "https://twitter.com/clashreport/status/2133139666732044745",
+      "https://twitter.com/clashreport/status/2133139991756784030"
     ]
   }
 }
