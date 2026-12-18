@@ -1,11 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2133810618285052082",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2133813690390778232",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2133507691305672879",
-      "https://twitter.com/IranIntlbrk/status/2133509575135379474",
-      "https://twitter.com/IranIntlbrk/status/2133509751145152635",
       "https://twitter.com/IranIntlbrk/status/2133513134136803369",
       "https://twitter.com/IranIntlbrk/status/2133515751034442149",
       "https://twitter.com/IranIntlbrk/status/2133517686839882229",
@@ -102,7 +99,10 @@
       "https://twitter.com/IranIntlbrk/status/2133808799769362494",
       "https://twitter.com/IranIntlbrk/status/2133809490159886707",
       "https://twitter.com/IranIntlbrk/status/2133809931975360638",
-      "https://twitter.com/IranIntlbrk/status/2133810618285052082"
+      "https://twitter.com/IranIntlbrk/status/2133810618285052082",
+      "https://twitter.com/IranIntlbrk/status/2133812908995805580",
+      "https://twitter.com/IranIntlbrk/status/2133813501810421995",
+      "https://twitter.com/IranIntlbrk/status/2133813690390778232"
     ]
   },
   "CNN": {
@@ -594,10 +594,8 @@
   },
   "Open Source Intel": {
     "username": "Osint613",
-    "last_guid": "https://twitter.com/Osint613/status/2133809153445437945",
+    "last_guid": "https://twitter.com/Osint613/status/2133814146793656724",
     "seen": [
-      "https://twitter.com/Osint613/status/2133267540411338850",
-      "https://twitter.com/Osint613/status/2133267829394968758",
       "https://twitter.com/Osint613/status/2133268639889428610",
       "https://twitter.com/Osint613/status/2133269970310283500",
       "https://twitter.com/Osint613/status/2133270811653910781",
@@ -695,7 +693,9 @@
       "https://twitter.com/Osint613/status/2133721405329957174",
       "https://twitter.com/Osint613/status/2133754729247412617",
       "https://twitter.com/Osint613/status/2133763973551931601",
-      "https://twitter.com/Osint613/status/2133809153445437945"
+      "https://twitter.com/Osint613/status/2133809153445437945",
+      "https://twitter.com/Osint613/status/2133812744780739034",
+      "https://twitter.com/Osint613/status/2133814146793656724"
     ]
   },
   "Channel 14": {
@@ -1258,11 +1258,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2133681402306871620",
+    "last_guid": "https://twitter.com/clashreport/status/2133814707366793667",
     "seen": [
-      "https://twitter.com/clashreport/status/2133613545866625147",
-      "https://twitter.com/clashreport/status/2133617024651640919",
-      "https://twitter.com/clashreport/status/2133617622658757000",
       "https://twitter.com/clashreport/status/2133621972764627257",
       "https://twitter.com/clashreport/status/2133633131463033296",
       "https://twitter.com/clashreport/status/2133633522845847995",
@@ -1359,7 +1356,10 @@
       "https://twitter.com/clashreport/status/2133680578687824331",
       "https://twitter.com/clashreport/status/2133680842010735005",
       "https://twitter.com/clashreport/status/2133681158294847727",
-      "https://twitter.com/clashreport/status/2133681402306871620"
+      "https://twitter.com/clashreport/status/2133681402306871620",
+      "https://twitter.com/clashreport/status/2133814435856949618",
+      "https://twitter.com/clashreport/status/2133814392944754974",
+      "https://twitter.com/clashreport/status/2133814707366793667"
     ]
   }
 }
